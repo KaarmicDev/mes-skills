@@ -288,8 +288,8 @@ details.pli > summary small { font-weight: 400; color: var(--texte2); font-size:
 
 /* Notification */
 #notif { position: fixed; bottom: 18px; left: 50%; z-index: 60; translate: -50% 140%; display: flex; gap: 10px; align-items: center; padding: 10px 16px; border-radius: 14px;
-  background: #fff; color: #111; box-shadow: 0 16px 40px rgba(0,0,0,.5); font-size: 13px; transition: translate .3s cubic-bezier(.2,.9,.3,1); }
-#notif.ouvert { translate: -50% 0; }
+  background: #fff; color: #111; box-shadow: 0 16px 40px rgba(0,0,0,.5); font-size: 13px; transition: translate .3s cubic-bezier(.2,.9,.3,1), opacity .3s; opacity: 0; pointer-events: none; }
+#notif.ouvert { translate: -50% 0; opacity: 1; pointer-events: auto; }
 #notif b { font-weight: 650; }
 /* Alerte de confirmation */
 #alerte { position: fixed; inset: 0; z-index: 70; display: none; place-items: center; background: rgba(0,0,0,.5); }
